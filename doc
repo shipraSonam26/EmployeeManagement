@@ -1,0 +1,14 @@
+mkdir EmployeeManagement
+cd EmployeeManagement 
+git init
+python3 -m venv .venv
+source .venv/bin/activate
+touch requirements.txt
+pip install -r requirements.txt
+pip list
+touch .gitignore
+ls -la
+django-admin startproject config .  # the . at the end. It tells Django to create the project in the current directory rather than creating another nested directory.
+touch Dockerfile
+touch docker-compose.yml
+touch .env
